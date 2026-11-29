@@ -138,7 +138,7 @@
     "last_name": "Aubrey",
     "player_id": "11533",
     "position": "K",
-    "search_rank": 89,
+    "search_rank": 91,
     "status": "Active",
     "team": "DAL",
     "years_exp": 3
@@ -228,7 +228,7 @@
     "last_name": "Nix",
     "player_id": "11563",
     "position": "QB",
-    "search_rank": 46,
+    "search_rank": 45,
     "status": "Active",
     "team": "DEN",
     "years_exp": 2
@@ -246,7 +246,7 @@
     "last_name": "Maye",
     "player_id": "11564",
     "position": "QB",
-    "search_rank": 10,
+    "search_rank": 11,
     "status": "Active",
     "team": "NE",
     "years_exp": 2
@@ -282,7 +282,7 @@
     "last_name": "Daniels",
     "player_id": "11566",
     "position": "QB",
-    "search_rank": 22,
+    "search_rank": 20,
     "status": "Active",
     "team": "WAS",
     "years_exp": 2
@@ -403,8 +403,8 @@
     ],
     "first_name": "Malik",
     "full_name": "Malik Washington",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Knee",
+    "injury_status": "Out",
     "last_name": "Washington",
     "player_id": "11610",
     "position": "WR",
@@ -786,7 +786,7 @@
     "last_name": "Skattebo",
     "player_id": "12481",
     "position": "RB",
-    "search_rank": 36,
+    "search_rank": 37,
     "status": "Active",
     "team": "NYG",
     "years_exp": 1
@@ -961,8 +961,8 @@
     ],
     "first_name": "Ollie",
     "full_name": "Ollie Gordon II",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
     "last_name": "Gordon II",
     "player_id": "12495",
     "position": "RB",
@@ -1092,7 +1092,7 @@
     "last_name": "Dart",
     "player_id": "12508",
     "position": "QB",
-    "search_rank": 44,
+    "search_rank": 43,
     "status": "Inactive",
     "team": "NYG",
     "years_exp": 1
@@ -1146,7 +1146,7 @@
     "last_name": "Loveland",
     "player_id": "12517",
     "position": "TE",
-    "search_rank": 36,
+    "search_rank": 37,
     "status": "Active",
     "team": "CHI",
     "years_exp": 1
@@ -1164,7 +1164,7 @@
     "last_name": "Warren",
     "player_id": "12518",
     "position": "TE",
-    "search_rank": 48,
+    "search_rank": 49,
     "status": "Active",
     "team": "IND",
     "years_exp": 1
@@ -1358,8 +1358,8 @@
     ],
     "first_name": "Tyler",
     "full_name": "Tyler Shough",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
     "last_name": "Shough",
     "player_id": "12545",
     "position": "QB",
@@ -1435,7 +1435,7 @@
     "last_name": "Beck",
     "player_id": "13272",
     "position": "QB",
-    "search_rank": 288,
+    "search_rank": 287,
     "status": "Active",
     "team": "ARI",
     "years_exp": 0
@@ -1633,7 +1633,7 @@
     "last_name": "Lemon",
     "player_id": "13294",
     "position": "WR",
-    "search_rank": 89,
+    "search_rank": 91,
     "status": "Active",
     "team": "PHI",
     "years_exp": 0
@@ -1651,7 +1651,7 @@
     "last_name": "Douglas",
     "player_id": "13296",
     "position": "WR",
-    "search_rank": 197,
+    "search_rank": 199,
     "status": "Active",
     "team": "MIA",
     "years_exp": 0
@@ -1957,7 +1957,7 @@
     "last_name": "Black",
     "player_id": "13414",
     "position": "RB",
-    "search_rank": 162,
+    "search_rank": 161,
     "status": "Active",
     "team": "SF",
     "years_exp": 0
@@ -1993,7 +1993,7 @@
     "last_name": "Raridon",
     "player_id": "13421",
     "position": "TE",
-    "search_rank": 364,
+    "search_rank": 363,
     "status": "Active",
     "team": "NE",
     "years_exp": 0
@@ -2150,8 +2150,8 @@
     ],
     "first_name": "Mike",
     "full_name": "Mike Evans",
-    "injury_body_part": "Achilles",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Evans",
     "player_id": "2216",
     "position": "WR",
@@ -2179,7 +2179,7 @@
     "years_exp": 11
   },
   "2449": {
-    "age": 32,
+    "age": 33,
     "college": "Maryland",
     "fantasy_positions": [
       "WR"
@@ -2194,6 +2194,24 @@
     "search_rank": 105,
     "status": "Active",
     "team": "WAS",
+    "years_exp": 11
+  },
+  "2505": {
+    "age": 34,
+    "college": "Georgia Tech",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Darren",
+    "full_name": "Darren Waller",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Waller",
+    "player_id": "2505",
+    "position": "TE",
+    "search_rank": 355,
+    "status": "Active",
+    "team": "CAR",
     "years_exp": 11
   },
   "2747": {
@@ -2317,7 +2335,7 @@
     "last_name": "Prescott",
     "player_id": "3294",
     "position": "QB",
-    "search_rank": 38,
+    "search_rank": 37,
     "status": "Active",
     "team": "DAL",
     "years_exp": 10
@@ -2389,7 +2407,7 @@
     "last_name": "Watson",
     "player_id": "4017",
     "position": "QB",
-    "search_rank": 290,
+    "search_rank": 291,
     "status": "Active",
     "team": "CLE",
     "years_exp": 9
@@ -2515,7 +2533,7 @@
     "last_name": "Stafford",
     "player_id": "421",
     "position": "QB",
-    "search_rank": 65,
+    "search_rank": 66,
     "status": "Active",
     "team": "LAR",
     "years_exp": 17
@@ -2587,7 +2605,7 @@
     "last_name": "Mayfield",
     "player_id": "4892",
     "position": "QB",
-    "search_rank": 77,
+    "search_rank": 76,
     "status": "Active",
     "team": "TB",
     "years_exp": 8
@@ -2677,7 +2695,7 @@
     "last_name": "Gesicki",
     "player_id": "4993",
     "position": "TE",
-    "search_rank": 395,
+    "search_rank": 396,
     "status": "Active",
     "team": "CIN",
     "years_exp": 8
@@ -2835,12 +2853,12 @@
     "first_name": "A.J.",
     "full_name": "A.J. Brown",
     "injury_body_part": "Hamstring",
-    "injury_status": "Out",
+    "injury_status": "IR",
     "last_name": "Brown",
     "player_id": "5859",
     "position": "WR",
     "search_rank": 17,
-    "status": "Active",
+    "status": "Inactive",
     "team": "NE",
     "years_exp": 7
   },
@@ -3055,7 +3073,7 @@
     "last_name": "Jefferson",
     "player_id": "6794",
     "position": "WR",
-    "search_rank": 11,
+    "search_rank": 12,
     "status": "Active",
     "team": "MIN",
     "years_exp": 6
@@ -3073,7 +3091,7 @@
     "last_name": "Herbert",
     "player_id": "6797",
     "position": "QB",
-    "search_rank": 34,
+    "search_rank": 33,
     "status": "Active",
     "team": "LAC",
     "years_exp": 6
@@ -3087,7 +3105,7 @@
     "first_name": "Tee",
     "full_name": "Tee Higgins",
     "injury_body_part": "Hamstring",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "last_name": "Higgins",
     "player_id": "6801",
     "position": "WR",
@@ -3181,7 +3199,7 @@
     "last_name": "Hurts",
     "player_id": "6904",
     "position": "QB",
-    "search_rank": 28,
+    "search_rank": 27,
     "status": "Inactive",
     "team": "PHI",
     "years_exp": 6
@@ -3325,7 +3343,7 @@
     "last_name": "Jones",
     "player_id": "7527",
     "position": "QB",
-    "search_rank": 402,
+    "search_rank": 403,
     "status": "Active",
     "team": "SF",
     "years_exp": 5
@@ -3541,7 +3559,7 @@
     "last_name": "McPherson",
     "player_id": "7839",
     "position": "K",
-    "search_rank": 155,
+    "search_rank": 153,
     "status": "Active",
     "team": "CIN",
     "years_exp": 5
@@ -3847,7 +3865,7 @@
     "last_name": "Walker III",
     "player_id": "8151",
     "position": "RB",
-    "search_rank": 17,
+    "search_rank": 19,
     "status": "Active",
     "team": "KC",
     "years_exp": 4
@@ -4130,8 +4148,8 @@
     ],
     "first_name": "Brenton",
     "full_name": "Brenton Strange",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Head",
+    "injury_status": "Questionable",
     "last_name": "Strange",
     "player_id": "9480",
     "position": "TE",
@@ -4153,7 +4171,7 @@
     "last_name": "Mayer",
     "player_id": "9482",
     "position": "TE",
-    "search_rank": 417,
+    "search_rank": 418,
     "status": "Active",
     "team": "LV",
     "years_exp": 3
@@ -4207,7 +4225,7 @@
     "last_name": "Smith-Njigba",
     "player_id": "9488",
     "position": "WR",
-    "search_rank": 5,
+    "search_rank": 6,
     "status": "Active",
     "team": "SEA",
     "years_exp": 3
@@ -4301,24 +4319,6 @@
     "status": "Active",
     "team": "ATL",
     "years_exp": 3
-  },
-  "96": {
-    "age": 42,
-    "college": "California",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "first_name": "Aaron",
-    "full_name": "Aaron Rodgers",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Rodgers",
-    "player_id": "96",
-    "position": "QB",
-    "search_rank": 186,
-    "status": "Active",
-    "team": null,
-    "years_exp": 21
   },
   "9753": {
     "age": 25,
