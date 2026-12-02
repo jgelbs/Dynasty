@@ -48,7 +48,7 @@
     "last_name": "Rodriguez Jr.",
     "player_id": "10219",
     "position": "RB",
-    "search_rank": 127,
+    "search_rank": 125,
     "status": "Active",
     "team": "JAX",
     "years_exp": 3
@@ -123,6 +123,24 @@
     "search_rank": 58,
     "status": "Active",
     "team": "DET",
+    "years_exp": 3
+  },
+  "11292": {
+    "age": 28,
+    "college": "Illinois",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "first_name": "Tommy",
+    "full_name": "Tommy DeVito",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "DeVito",
+    "player_id": "11292",
+    "position": "QB",
+    "search_rank": 656,
+    "status": "Active",
+    "team": "NE",
     "years_exp": 3
   },
   "11533": {
@@ -215,6 +233,24 @@
     "team": "CHI",
     "years_exp": 2
   },
+  "11562": {
+    "age": 26,
+    "college": "South Carolina",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "first_name": "Spencer",
+    "full_name": "Spencer Rattler",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Rattler",
+    "player_id": "11562",
+    "position": "QB",
+    "search_rank": 686,
+    "status": "Active",
+    "team": "NO",
+    "years_exp": 2
+  },
   "11563": {
     "age": 26,
     "college": "Oregon",
@@ -282,7 +318,7 @@
     "last_name": "Daniels",
     "player_id": "11566",
     "position": "QB",
-    "search_rank": 22,
+    "search_rank": 20,
     "status": "Active",
     "team": "WAS",
     "years_exp": 2
@@ -303,6 +339,24 @@
     "search_rank": 135,
     "status": "Active",
     "team": "NYJ",
+    "years_exp": 2
+  },
+  "11577": {
+    "age": 24,
+    "college": "Clemson",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Will",
+    "full_name": "Will Shipley",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Shipley",
+    "player_id": "11577",
+    "position": "RB",
+    "search_rank": 686,
+    "status": "Active",
+    "team": "PHI",
     "years_exp": 2
   },
   "11583": {
@@ -403,13 +457,13 @@
     ],
     "first_name": "Malik",
     "full_name": "Malik Washington",
-    "injury_body_part": "Knee",
-    "injury_status": "Out",
+    "injury_body_part": "Knee - ACL",
+    "injury_status": "IR",
     "last_name": "Washington",
     "player_id": "11610",
     "position": "WR",
-    "search_rank": 176,
-    "status": "Active",
+    "search_rank": 177,
+    "status": "Inactive",
     "team": "MIA",
     "years_exp": 2
   },
@@ -444,7 +498,7 @@
     "last_name": "Odunze",
     "player_id": "11620",
     "position": "WR",
-    "search_rank": 63,
+    "search_rank": 65,
     "status": "Active",
     "team": "CHI",
     "years_exp": 2
@@ -620,13 +674,31 @@
     "first_name": "Kimani",
     "full_name": "Kimani Vidal",
     "injury_body_part": "Knee",
-    "injury_status": "Questionable",
+    "injury_status": "Doubtful",
     "last_name": "Vidal",
     "player_id": "11647",
     "position": "RB",
     "search_rank": 141,
     "status": "Active",
     "team": "LAC",
+    "years_exp": 2
+  },
+  "11655": {
+    "age": 27,
+    "college": "Purdue",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "first_name": "Tyrone",
+    "full_name": "Tyrone Tracy Jr.",
+    "injury_body_part": "Hamstring",
+    "injury_status": "IR",
+    "last_name": "Tracy Jr.",
+    "player_id": "11655",
+    "position": "RB",
+    "search_rank": 110,
+    "status": "Inactive",
+    "team": "NYG",
     "years_exp": 2
   },
   "1166": {
@@ -717,24 +789,6 @@
     "search_rank": 209,
     "status": "Active",
     "team": "NO",
-    "years_exp": 2
-  },
-  "12185": {
-    "age": 27,
-    "college": "Notre Dame",
-    "fantasy_positions": [
-      "K"
-    ],
-    "first_name": "Spencer",
-    "full_name": "Spencer Shrader",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Shrader",
-    "player_id": "12185",
-    "position": "K",
-    "search_rank": 355,
-    "status": "Active",
-    "team": "IND",
     "years_exp": 2
   },
   "12469": {
@@ -872,7 +926,7 @@
     "first_name": "Bhayshul",
     "full_name": "Bhayshul Tuten",
     "injury_body_part": "Ankle",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Tuten",
     "player_id": "12490",
     "position": "RB",
@@ -961,12 +1015,12 @@
     ],
     "first_name": "Ollie",
     "full_name": "Ollie Gordon II",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Gordon II",
     "player_id": "12495",
     "position": "RB",
-    "search_rank": 383,
+    "search_rank": 385,
     "status": "Active",
     "team": "MIA",
     "years_exp": 1
@@ -1164,7 +1218,7 @@
     "last_name": "Warren",
     "player_id": "12518",
     "position": "TE",
-    "search_rank": 48,
+    "search_rank": 49,
     "status": "Active",
     "team": "IND",
     "years_exp": 1
@@ -1242,7 +1296,7 @@
     "years_exp": 1
   },
   "12527": {
-    "age": 22,
+    "age": 23,
     "college": "Boise State",
     "fantasy_positions": [
       "RB"
@@ -1358,13 +1412,13 @@
     ],
     "first_name": "Tyler",
     "full_name": "Tyler Shough",
-    "injury_body_part": "Shoulder",
-    "injury_status": "Questionable",
+    "injury_body_part": "Shoulder - AC Joint",
+    "injury_status": "Out",
     "last_name": "Shough",
     "player_id": "12545",
     "position": "QB",
     "search_rank": 88,
-    "status": "Active",
+    "status": "Inactive",
     "team": "NO",
     "years_exp": 1
   },
@@ -1431,7 +1485,7 @@
     "first_name": "Carson",
     "full_name": "Carson Beck",
     "injury_body_part": "Back",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Beck",
     "player_id": "13272",
     "position": "QB",
@@ -1441,7 +1495,7 @@
     "years_exp": 0
   },
   "13274": {
-    "age": 22,
+    "age": 23,
     "college": "Alabama",
     "fantasy_positions": [
       "WR"
@@ -1466,8 +1520,8 @@
     ],
     "first_name": "Ty",
     "full_name": "Ty Simpson",
-    "injury_body_part": "Coach's Decision",
-    "injury_status": "Out",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Simpson",
     "player_id": "13275",
     "position": "QB",
@@ -1543,7 +1597,7 @@
     "last_name": "Fields",
     "player_id": "13285",
     "position": "WR",
-    "search_rank": 199,
+    "search_rank": 201,
     "status": "Active",
     "team": "NYG",
     "years_exp": 0
@@ -1674,24 +1728,6 @@
     "team": "CLE",
     "years_exp": 0
   },
-  "13299": {
-    "age": 25,
-    "college": "Texas A&M",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "first_name": "Nate",
-    "full_name": "Nate Boerkircher",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Boerkircher",
-    "player_id": "13299",
-    "position": "TE",
-    "search_rank": 674,
-    "status": "Active",
-    "team": "JAX",
-    "years_exp": 0
-  },
   "13301": {
     "age": 22,
     "college": "Clemson",
@@ -1700,8 +1736,8 @@
     ],
     "first_name": "Antonio",
     "full_name": "Antonio Williams",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
+    "injury_body_part": "Knee - Meniscus",
+    "injury_status": "Doubtful",
     "last_name": "Williams",
     "player_id": "13301",
     "position": "WR",
@@ -1791,13 +1827,31 @@
     "first_name": "Zachariah",
     "full_name": "Zachariah Branch",
     "injury_body_part": "Hamstring",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Branch",
     "player_id": "13320",
     "position": "WR",
     "search_rank": 185,
     "status": "Active",
     "team": "ATL",
+    "years_exp": 0
+  },
+  "13322": {
+    "age": 23,
+    "college": "Stanford",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Sam",
+    "full_name": "Sam Roush",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Roush",
+    "player_id": "13322",
+    "position": "TE",
+    "search_rank": 630,
+    "status": "Active",
+    "team": "CHI",
     "years_exp": 0
   },
   "13330": {
@@ -1863,7 +1917,7 @@
     "first_name": "Denzel",
     "full_name": "Denzel Boston",
     "injury_body_part": "Quadriceps",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Boston",
     "player_id": "13346",
     "position": "WR",
@@ -1916,32 +1970,14 @@
     ],
     "first_name": "Skyler",
     "full_name": "Skyler Bell",
-    "injury_body_part": "Coach's Decision",
-    "injury_status": "Out",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Bell",
     "player_id": "13402",
     "position": "WR",
     "search_rank": 392,
     "status": "Active",
     "team": "BUF",
-    "years_exp": 0
-  },
-  "13405": {
-    "age": 23,
-    "college": "Penn State",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Kaytron",
-    "full_name": "Kaytron Allen",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Allen",
-    "player_id": "13405",
-    "position": "RB",
-    "search_rank": 157,
-    "status": "Active",
-    "team": "MIA",
     "years_exp": 0
   },
   "13414": {
@@ -1957,7 +1993,7 @@
     "last_name": "Black",
     "player_id": "13414",
     "position": "RB",
-    "search_rank": 162,
+    "search_rank": 161,
     "status": "Active",
     "team": "SF",
     "years_exp": 0
@@ -1993,7 +2029,7 @@
     "last_name": "Raridon",
     "player_id": "13421",
     "position": "TE",
-    "search_rank": 365,
+    "search_rank": 363,
     "status": "Active",
     "team": "NE",
     "years_exp": 0
@@ -2014,6 +2050,24 @@
     "search_rank": 375,
     "status": "Active",
     "team": "IND",
+    "years_exp": 0
+  },
+  "13545": {
+    "age": 23,
+    "college": "Florida",
+    "fantasy_positions": [
+      "K"
+    ],
+    "first_name": "Trey",
+    "full_name": "Trey Smack",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Smack",
+    "player_id": "13545",
+    "position": "K",
+    "search_rank": 194,
+    "status": "Active",
+    "team": "GB",
     "years_exp": 0
   },
   "1373": {
@@ -2088,42 +2142,6 @@
     "team": "KC",
     "years_exp": 13
   },
-  "1479": {
-    "age": 34,
-    "college": "California",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "first_name": "Keenan",
-    "full_name": "Keenan Allen",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Allen",
-    "player_id": "1479",
-    "position": "WR",
-    "search_rank": 180,
-    "status": "Active",
-    "team": "SF",
-    "years_exp": 13
-  },
-  "2020": {
-    "age": 35,
-    "college": "Tulane",
-    "fantasy_positions": [
-      "K"
-    ],
-    "first_name": "Cairo",
-    "full_name": "Cairo Santos",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Santos",
-    "player_id": "2020",
-    "position": "K",
-    "search_rank": 190,
-    "status": "Active",
-    "team": "CHI",
-    "years_exp": 12
-  },
   "2133": {
     "age": 33,
     "college": "Fresno State",
@@ -2191,7 +2209,7 @@
     "last_name": "Diggs",
     "player_id": "2449",
     "position": "WR",
-    "search_rank": 104,
+    "search_rank": 105,
     "status": "Active",
     "team": "WAS",
     "years_exp": 11
@@ -2313,7 +2331,7 @@
     "first_name": "Tyler",
     "full_name": "Tyler Higbee",
     "injury_body_part": "Chest",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Higbee",
     "player_id": "3271",
     "position": "TE",
@@ -2402,13 +2420,13 @@
     ],
     "first_name": "Deshaun",
     "full_name": "Deshaun Watson",
-    "injury_body_part": "Knee",
-    "injury_status": "Out",
+    "injury_body_part": "Knee - ACL",
+    "injury_status": "IR",
     "last_name": "Watson",
     "player_id": "4017",
     "position": "QB",
     "search_rank": 291,
-    "status": "Active",
+    "status": "Inactive",
     "team": "CLE",
     "years_exp": 9
   },
@@ -2428,24 +2446,6 @@
     "search_rank": 4,
     "status": "Active",
     "team": "SF",
-    "years_exp": 9
-  },
-  "4035": {
-    "age": 31,
-    "college": "Tennessee",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Alvin",
-    "full_name": "Alvin Kamara",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Kamara",
-    "player_id": "4035",
-    "position": "RB",
-    "search_rank": 119,
-    "status": "Active",
-    "team": "NO",
     "years_exp": 9
   },
   "4046": {
@@ -2503,7 +2503,7 @@
     "years_exp": 9
   },
   "4199": {
-    "age": 31,
+    "age": 32,
     "college": "UTEP",
     "fantasy_positions": [
       "RB"
@@ -2745,7 +2745,7 @@
     "first_name": "Dallas",
     "full_name": "Dallas Goedert",
     "injury_body_part": "Shoulder",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Goedert",
     "player_id": "5022",
     "position": "TE",
@@ -2821,7 +2821,7 @@
     "last_name": "Murray",
     "player_id": "5849",
     "position": "QB",
-    "search_rank": 87,
+    "search_rank": 89,
     "status": "Active",
     "team": "MIN",
     "years_exp": 7
@@ -2835,7 +2835,7 @@
     "first_name": "Josh",
     "full_name": "Josh Jacobs",
     "injury_body_part": "Finger",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Jacobs",
     "player_id": "5850",
     "position": "RB",
@@ -3087,7 +3087,7 @@
     "first_name": "Justin",
     "full_name": "Justin Herbert",
     "injury_body_part": "Concussion",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Herbert",
     "player_id": "6797",
     "position": "QB",
@@ -3105,7 +3105,7 @@
     "first_name": "Tee",
     "full_name": "Tee Higgins",
     "injury_body_part": "Hamstring",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Higgins",
     "player_id": "6801",
     "position": "WR",
@@ -3158,8 +3158,8 @@
     ],
     "first_name": "J.K.",
     "full_name": "J.K. Dobbins",
-    "injury_body_part": "Personal",
-    "injury_status": "Sus",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Dobbins",
     "player_id": "6806",
     "position": "RB",
@@ -3199,7 +3199,7 @@
     "last_name": "Hurts",
     "player_id": "6904",
     "position": "QB",
-    "search_rank": 29,
+    "search_rank": 27,
     "status": "Inactive",
     "team": "PHI",
     "years_exp": 6
@@ -3213,7 +3213,7 @@
     "first_name": "Juwan",
     "full_name": "Juwan Johnson",
     "injury_body_part": "Hamstring",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Johnson",
     "player_id": "7002",
     "position": "TE",
@@ -3273,7 +3273,7 @@
     "position": "WR",
     "search_rank": 123,
     "status": "Active",
-    "team": "MIN",
+    "team": null,
     "years_exp": 6
   },
   "7523": {
@@ -3446,8 +3446,8 @@
     ],
     "first_name": "Kenny",
     "full_name": "Kenny Gainwell",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
     "last_name": "Gainwell",
     "player_id": "7567",
     "position": "RB",
@@ -3559,7 +3559,7 @@
     "last_name": "McPherson",
     "player_id": "7839",
     "position": "K",
-    "search_rank": 155,
+    "search_rank": 153,
     "status": "Active",
     "team": "CIN",
     "years_exp": 5
@@ -3573,7 +3573,7 @@
     "first_name": "Jake",
     "full_name": "Jake Ferguson",
     "injury_body_part": "Knee",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Ferguson",
     "player_id": "8110",
     "position": "TE",
@@ -3609,7 +3609,7 @@
     "first_name": "Zonovan",
     "full_name": "Zonovan Knight",
     "injury_body_part": "Back",
-    "injury_status": "Out",
+    "injury_status": "Doubtful",
     "last_name": "Knight",
     "player_id": "8122",
     "position": "RB",
@@ -3860,8 +3860,8 @@
     ],
     "first_name": "Kenneth",
     "full_name": "Kenneth Walker III",
-    "injury_body_part": "Groin",
-    "injury_status": "Out",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Walker III",
     "player_id": "8151",
     "position": "RB",
@@ -3933,7 +3933,7 @@
     "first_name": "Christian",
     "full_name": "Christian Watson",
     "injury_body_part": "Concussion",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Watson",
     "player_id": "8167",
     "position": "WR",
@@ -3969,7 +3969,7 @@
     "first_name": "Brock",
     "full_name": "Brock Purdy",
     "injury_body_part": "Ankle",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Purdy",
     "player_id": "8183",
     "position": "QB",
@@ -4135,7 +4135,7 @@
     "last_name": "Richardson Sr.",
     "player_id": "9229",
     "position": "QB",
-    "search_rank": 471,
+    "search_rank": 473,
     "status": "Active",
     "team": "IND",
     "years_exp": 3
@@ -4149,7 +4149,7 @@
     "first_name": "Brenton",
     "full_name": "Brenton Strange",
     "injury_body_part": "Concussion",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Strange",
     "player_id": "9480",
     "position": "TE",
@@ -4189,7 +4189,7 @@
     "last_name": "Kraft",
     "player_id": "9484",
     "position": "TE",
-    "search_rank": 63,
+    "search_rank": 65,
     "status": "Active",
     "team": "GB",
     "years_exp": 3
@@ -4203,7 +4203,7 @@
     "first_name": "Parker",
     "full_name": "Parker Washington",
     "injury_body_part": "Shoulder",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Washington",
     "player_id": "9487",
     "position": "WR",
@@ -4328,8 +4328,8 @@
     ],
     "first_name": "Zach",
     "full_name": "Zach Charbonnet",
-    "injury_body_part": "Shoulder",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Charbonnet",
     "player_id": "9753",
     "position": "RB",
@@ -4365,7 +4365,7 @@
     "first_name": "Jordan",
     "full_name": "Jordan Addison",
     "injury_body_part": "Thumb",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "last_name": "Addison",
     "player_id": "9756",
     "position": "WR",
@@ -4409,24 +4409,6 @@
     "status": "Active",
     "team": "BAL",
     "years_exp": 3
-  },
-  "BAL": {
-    "age": null,
-    "college": null,
-    "fantasy_positions": [
-      "DEF"
-    ],
-    "first_name": "Baltimore",
-    "full_name": null,
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Ravens",
-    "player_id": "BAL",
-    "position": "DEF",
-    "search_rank": null,
-    "status": null,
-    "team": "BAL",
-    "years_exp": null
   },
   "BUF": {
     "age": null,
@@ -4626,6 +4608,24 @@
     "team": "NYG",
     "years_exp": null
   },
+  "NYJ": {
+    "age": null,
+    "college": null,
+    "fantasy_positions": [
+      "DEF"
+    ],
+    "first_name": "New York",
+    "full_name": null,
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Jets",
+    "player_id": "NYJ",
+    "position": "DEF",
+    "search_rank": null,
+    "status": null,
+    "team": "NYJ",
+    "years_exp": null
+  },
   "PHI": {
     "age": null,
     "college": null,
@@ -4680,6 +4680,24 @@
     "team": "SEA",
     "years_exp": null
   },
+  "SF": {
+    "age": null,
+    "college": null,
+    "fantasy_positions": [
+      "DEF"
+    ],
+    "first_name": "San Francisco",
+    "full_name": null,
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "49ers",
+    "player_id": "SF",
+    "position": "DEF",
+    "search_rank": null,
+    "status": null,
+    "team": "SF",
+    "years_exp": null
+  },
   "TB": {
     "age": null,
     "college": null,
@@ -4696,24 +4714,6 @@
     "search_rank": null,
     "status": null,
     "team": "TB",
-    "years_exp": null
-  },
-  "WAS": {
-    "age": null,
-    "college": null,
-    "fantasy_positions": [
-      "DEF"
-    ],
-    "first_name": "Washington",
-    "full_name": null,
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Commanders",
-    "player_id": "WAS",
-    "position": "DEF",
-    "search_rank": null,
-    "status": null,
-    "team": "WAS",
     "years_exp": null
   }
 }
