@@ -12164,5 +12164,103 @@
     "transaction_id": "1431230711276273664",
     "type": "free_agent",
     "waiver_budget": []
+  },
+  {
+    "adds": {
+      "DET": 8
+    },
+    "consenter_ids": [
+      8
+    ],
+    "created": 1796302309668,
+    "creator": "995972933296283648",
+    "draft_picks": [],
+    "drops": {
+      "5906": 8
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      8
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796302309668,
+    "transaction_id": "1434199472438530048",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "adds": {
+      "12509": 2
+    },
+    "consenter_ids": [
+      2
+    ],
+    "created": 1796236373337,
+    "creator": "996057383010910208",
+    "draft_picks": [],
+    "drops": {
+      "3321": 2
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      2
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796236373337,
+    "transaction_id": "1433922915421655040",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "adds": null,
+    "consenter_ids": [
+      2
+    ],
+    "created": 1796236288822,
+    "creator": "996057383010910208",
+    "draft_picks": [],
+    "drops": {
+      "12773": 2
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      2
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796236288822,
+    "transaction_id": "1433922560940056576",
+    "type": "free_agent",
+    "waiver_budget": []
+  },
+  {
+    "adds": {
+      "8121": 8
+    },
+    "consenter_ids": [
+      8
+    ],
+    "created": 1796214077959,
+    "creator": "995972933296283648",
+    "draft_picks": [],
+    "drops": {
+      "7527": 8
+    },
+    "leg": 13,
+    "metadata": null,
+    "roster_ids": [
+      8
+    ],
+    "settings": null,
+    "status": "complete",
+    "status_updated": 1796214077959,
+    "transaction_id": "1433829401828556800",
+    "type": "free_agent",
+    "waiver_budget": []
   }
 ]
