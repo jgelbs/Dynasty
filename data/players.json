@@ -313,8 +313,8 @@
     ],
     "first_name": "Jayden",
     "full_name": "Jayden Daniels",
-    "injury_body_part": "Ankle",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Daniels",
     "player_id": "11566",
     "position": "QB",
@@ -1836,24 +1836,6 @@
     "team": "ATL",
     "years_exp": 0
   },
-  "13322": {
-    "age": 23,
-    "college": "Stanford",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "first_name": "Sam",
-    "full_name": "Sam Roush",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Roush",
-    "player_id": "13322",
-    "position": "TE",
-    "search_rank": 630,
-    "status": "Active",
-    "team": "CHI",
-    "years_exp": 0
-  },
   "13330": {
     "age": 21,
     "college": "Oregon",
@@ -2323,7 +2305,7 @@
     "years_exp": 10
   },
   "3257": {
-    "age": 33,
+    "age": 34,
     "college": "NC State",
     "fantasy_positions": [
       "QB"
@@ -2446,24 +2428,6 @@
     "search_rank": 39,
     "status": "Active",
     "team": "KC",
-    "years_exp": 9
-  },
-  "4147": {
-    "age": 31,
-    "college": "Oklahoma",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "first_name": "Samaje",
-    "full_name": "Samaje Perine",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Perine",
-    "player_id": "4147",
-    "position": "RB",
-    "search_rank": 456,
-    "status": "Active",
-    "team": "CIN",
     "years_exp": 9
   },
   "4177": {
@@ -2906,8 +2870,8 @@
     ],
     "first_name": "Jakobi",
     "full_name": "Jakobi Meyers",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Ankle",
+    "injury_status": "Questionable",
     "last_name": "Meyers",
     "player_id": "5947",
     "position": "WR",
@@ -2952,6 +2916,24 @@
     "team": "BAL",
     "years_exp": 7
   },
+  "6083": {
+    "age": 32,
+    "college": "Utah",
+    "fantasy_positions": [
+      "K"
+    ],
+    "first_name": "Matt",
+    "full_name": "Matt Gay",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Gay",
+    "player_id": "6083",
+    "position": "K",
+    "search_rank": 239,
+    "status": "Active",
+    "team": "LV",
+    "years_exp": 7
+  },
   "6650": {
     "age": 30,
     "college": "Illinois",
@@ -2978,8 +2960,8 @@
     ],
     "first_name": "Joe",
     "full_name": "Joe Burrow",
-    "injury_body_part": "Ankle",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Burrow",
     "player_id": "6770",
     "position": "QB",
@@ -3068,8 +3050,8 @@
     ],
     "first_name": "Tee",
     "full_name": "Tee Higgins",
-    "injury_body_part": "Hamstring",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Higgins",
     "player_id": "6801",
     "position": "WR",
@@ -3374,8 +3356,8 @@
     ],
     "first_name": "Tutu",
     "full_name": "Tutu Atwell",
-    "injury_body_part": "Illness",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Atwell",
     "player_id": "7562",
     "position": "WR",
@@ -3544,6 +3526,24 @@
     "search_rank": 97,
     "status": "Active",
     "team": "DAL",
+    "years_exp": 4
+  },
+  "8111": {
+    "age": 27,
+    "college": "Washington",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "first_name": "Cade",
+    "full_name": "Cade Otton",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Otton",
+    "player_id": "8111",
+    "position": "TE",
+    "search_rank": 148,
+    "status": "Active",
+    "team": "TB",
     "years_exp": 4
   },
   "8112": {
@@ -4094,8 +4094,8 @@
     ],
     "first_name": "Brenton",
     "full_name": "Brenton Strange",
-    "injury_body_part": "Concussion",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Strange",
     "player_id": "9480",
     "position": "TE",
@@ -4355,6 +4355,24 @@
     "status": "Active",
     "team": "BAL",
     "years_exp": 3
+  },
+  "ATL": {
+    "age": null,
+    "college": null,
+    "fantasy_positions": [
+      "DEF"
+    ],
+    "first_name": "Atlanta",
+    "full_name": null,
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Falcons",
+    "player_id": "ATL",
+    "position": "DEF",
+    "search_rank": null,
+    "status": null,
+    "team": "ATL",
+    "years_exp": null
   },
   "BUF": {
     "age": null,
@@ -4678,24 +4696,6 @@
     "search_rank": null,
     "status": null,
     "team": "TB",
-    "years_exp": null
-  },
-  "WAS": {
-    "age": null,
-    "college": null,
-    "fantasy_positions": [
-      "DEF"
-    ],
-    "first_name": "Washington",
-    "full_name": null,
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Commanders",
-    "player_id": "WAS",
-    "position": "DEF",
-    "search_rank": null,
-    "status": null,
-    "team": "WAS",
     "years_exp": null
   }
 }
