@@ -115,8 +115,8 @@
     ],
     "first_name": "Tommy",
     "full_name": "Tommy DeVito",
-    "injury_body_part": "Chest",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "DeVito",
     "player_id": "11292",
     "position": "QB",
@@ -637,8 +637,8 @@
     ],
     "first_name": "Jalen",
     "full_name": "Jalen Coker",
-    "injury_body_part": "Quadriceps",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Coker",
     "player_id": "11646",
     "position": "WR",
@@ -2259,7 +2259,7 @@
     "first_name": "Darren",
     "full_name": "Darren Waller",
     "injury_body_part": "Knee",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "last_name": "Waller",
     "player_id": "2505",
     "position": "TE",
@@ -3069,7 +3069,7 @@
     "first_name": "Brandon",
     "full_name": "Brandon Aiyuk",
     "injury_body_part": "Lower Body",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "last_name": "Aiyuk",
     "player_id": "6803",
     "position": "WR",
@@ -3464,8 +3464,8 @@
     ],
     "first_name": "Rhamondre",
     "full_name": "Rhamondre Stevenson",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "last_name": "Stevenson",
     "player_id": "7611",
     "position": "RB",
@@ -3907,7 +3907,7 @@
     "years_exp": 4
   },
   "8183": {
-    "age": 26,
+    "age": 27,
     "college": "Iowa State",
     "fantasy_positions": [
       "QB"
@@ -4023,7 +4023,7 @@
     "first_name": "Chase",
     "full_name": "Chase Brown",
     "injury_body_part": "Ankle",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "last_name": "Brown",
     "player_id": "9224",
     "position": "RB",
@@ -4094,8 +4094,8 @@
     ],
     "first_name": "Anthony",
     "full_name": "Anthony Richardson Sr.",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Arm",
+    "injury_status": "Questionable",
     "last_name": "Richardson Sr.",
     "player_id": "9229",
     "position": "QB",
@@ -4105,7 +4105,7 @@
     "years_exp": 3
   },
   "9480": {
-    "age": 25,
+    "age": 26,
     "college": "Penn State",
     "fantasy_positions": [
       "TE"
