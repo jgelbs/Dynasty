@@ -781,8 +781,8 @@
     ],
     "first_name": "Woody",
     "full_name": "Woody Marks",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Ankle",
+    "injury_status": "Questionable",
     "last_name": "Marks",
     "player_id": "12474",
     "position": "RB",
@@ -1133,24 +1133,6 @@
     "team": "LAC",
     "years_exp": 1
   },
-  "12511": {
-    "age": 25,
-    "college": "Ohio State",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "first_name": "Will",
-    "full_name": "Will Howard",
-    "injury_body_part": null,
-    "injury_status": null,
-    "last_name": "Howard",
-    "player_id": "12511",
-    "position": "QB",
-    "search_rank": 497,
-    "status": "Active",
-    "team": "PIT",
-    "years_exp": 1
-  },
   "12512": {
     "age": 23,
     "college": "Ohio State",
@@ -1239,6 +1221,24 @@
     "search_rank": 40,
     "status": "Active",
     "team": "CHI",
+    "years_exp": 1
+  },
+  "12520": {
+    "age": 24,
+    "college": "Miami (FL)",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "first_name": "Xavier",
+    "full_name": "Xavier Restrepo",
+    "injury_body_part": null,
+    "injury_status": null,
+    "last_name": "Restrepo",
+    "player_id": "12520",
+    "position": "WR",
+    "search_rank": 633,
+    "status": "Active",
+    "team": "TEN",
     "years_exp": 1
   },
   "12522": {
@@ -3086,8 +3086,8 @@
     ],
     "first_name": "Brandon",
     "full_name": "Brandon Aiyuk",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Lower Body",
+    "injury_status": "Out",
     "last_name": "Aiyuk",
     "player_id": "6803",
     "position": "WR",
